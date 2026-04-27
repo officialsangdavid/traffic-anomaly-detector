@@ -1,3 +1,6 @@
 detector/config.yaml
 *.pyc
 __pycache__/
+.vscode/
+.env
+
